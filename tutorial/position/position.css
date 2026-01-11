@@ -1,0 +1,35 @@
+.container {
+    background-color: lightblue;
+    height: 150vh;
+    padding: 20px;
+    position: relative;
+    /** khia báo thuộc tính position: relative thì mới có thể dùng được cac thuộc tính top, left, right, bottom**/
+}
+.block {
+    height: 50px;
+}
+.block-1 {
+    background-color: orange;
+    position: relative;
+    left: 100px;
+}
+.block-2 {
+    background-color: aqua;
+    position: absolute;
+    /** vị trí của một absulute sẽ có vị trí tương đối với thuộc tính cha gần nhất của nó mà có thuộc tính 
+    position: relative/absulute/fixed/sticky**/
+    /* top: 100px; */
+    left: 50px;
+    /**nếu phần tử cha gần nhất không 1 trong 4 thuộc tính của position thì nó sẽ dựa vào thẻ html để căn chỉnh**/
+    bottom: 0;
+}
+.block-3 {
+    background-color: red;
+    /* position: fixed; */
+    left: 50px;
+    top: 0;
+    /**giống như absolute, fixed cũng bị loại bỏ khỏi trang, khi ta cuộn trang web thì thuộc tính có fixed sẽ đi theo trang, lướt đến đâu đi đến đấy, không bị biến mất khỏi tầm nhìn của người dùng**/
+    position: sticky;
+    /** vẫn nằm trên dòng chảy thông thường của trang, nó sẽ trở thành fixed khi ta cuộn đến thuộc tính đó
+    Sticky chỉ hoạt động trong phạm vi của div cha, ngoài phạm vị đó nó sẽ biến mất**/
+}

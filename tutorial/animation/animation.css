@@ -1,0 +1,93 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+.box {
+    width: 50px;
+    height: 50px;
+}
+.blue {
+    /* background-color: blue; */
+    /* transition-property: background-color, height , width;
+    transition-duration: 2s, 4s;
+    cursor: pointer; */
+    /* transition-delay: 2s; */
+    /* transition-timing-function: cubic-bezier(0.42, 0, 0.58, 1.0);  */
+    /* transition: all 2s ease-in-out; */
+    position: relative;
+    animation-name: loading, move;
+    animation-duration: 2s;
+    animation-iteration-count:infinite, 3;
+    animation-direction: alternate;
+    animation-delay: 2s;
+    animation-timing-function: ease-in-out;
+    transition: loading 2s infinite alternate, move 4s infinite alternate;
+}
+/* .blue:hover {
+    background-color: brown;
+    height: 250px;
+    width: 250px;
+} */
+@keyframes loading {
+    0%{
+        background-color: blue;
+    }
+    50% {
+        background-color: yellow;
+        width: 200px;
+        height: 200px;
+    }
+    75% {
+
+    }
+    100% {
+        background-color: brown;
+        height: 150px;
+        width: 150px;
+    }
+}
+@keyframes move {
+    from {
+        left: 0;
+    } to {
+        left: 50px;
+    }
+}
+.loading {
+    width: 20px;
+    height: 20px;
+    border: 5px solid black;
+    border-top-color: red;
+    border-right-color: burlywood;
+    border-bottom-color: chartreuse;
+    border-radius: 50%;
+    animation: circle-loading 1s infinite linear;
+}
+@keyframes circle-loading {
+    to {
+      transform: rotate(360deg);
+    }
+}
+
+
+
+
+
+
+.menu li {
+    display: inline-block;
+    position: relative;
+}
+.menu li::after {
+  width: 0;
+  height: 4px;
+  background-color: black;
+  content: '';
+  position:absolute;
+  bottom: -2px;
+  left: 0;
+  transition: width 1s;
+}
+.menu li:hover::after {
+  width: 100%;
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1><span style = "color:aqua">Đơn Gia Nhập Hội Fan Cuồng</span> Đội Tuyển Đội Bóng Đá Việt Nam</h1>
+    <p>Chào mừng bạn đến với hội của những trái tim đỏ rực, cháy hết mình vì màu cờ sắc áo!</p>
+    <form>
+        <label for = "fullname">Họ và tên (nhập đúng để chúng tôi gọi bạn đi bão nha)</label>
+        <br/>
+           <input 
+           type = "text" 
+           id = "fullname" 
+           name = "fullname" 
+           required 
+           placeholder = "Nhập họ và tên" 
+           size = "30"
+        />
+        <br/>
+        <br/>
+        <label for = "email">Email</label>
+        <br/>
+        <input 
+            type = "email"
+            id = "email"
+            name = "email"
+            required 
+            placeholder = "Nhập email của bạn"
+        />
+        <br/>
+        <br/>
+        <!--story-->
+        <label for = "story">Mô tả cảm xúc khi Việt Nam ghi bàn phút 90+</label>
+        <br/>
+        <textarea
+        name = "story"
+        id = "story"
+        placeholder = "Gỡ thật lòng, đừng giấu cảm xúc..."
+        row = "5"
+        cols = "50"
+        ></textarea>
+        <br/>
+        <br/>
+        <!-- giới tính-->
+        <fieldset>
+            <legend>Giới tính của bạn</legend>
+            <label for = "male">
+                <input 
+                id = "male" 
+                type = "radio" 
+                name = "gender"
+                value = "male"
+                />
+                Nam
+                <br/>
+            </label>
+            <label for = "female">
+                <input 
+                id = "female" 
+                type = "radio" 
+                name = "gender"
+                value = "female"
+                />
+                Nữ
+                <br/>
+            </label>
+            <label for = "orther">
+                <input 
+                id = "orther" 
+                type = "radio" 
+                name = "gender"
+                value = "orther"
+                />
+                Orther
+            </label>
+        </fieldset>
+        <br/>
+        <!--Vị trí yêu thích-->
+        <label for = "position">Bạn thích chơi ở vị trí nào</label>
+        <br/>
+        <select name = "position" id = "position">
+            <option value = "tiền đạo">Tiền đạo</option>
+            <option value = "thủ môn">Thủ môn</option>
+            <option value = "hậu vệ">Hậu vệ</option>
+            <option value = "tiền vệ">Tiền vệ</option>
+        </select>
+        <br/>
+        <label for = "fan-level">Mức độ fan cuồng của bạn ( từ 1 đến 10 )</label>
+        <br/>
+        <input 
+        type = "number"
+        id = "fan-level"
+        name = "fan-level"
+        min = "1"
+        max = "10"
+        step = "1"
+        />
+        <br/>
+        <label for = "favorite-player">Cầu thủ yêu thích của bạn</label>
+        <br/>
+        <input 
+        type = "text"
+        id = "favorite-player"
+        name = "favorite-player"
+        list = "players"
+        />
+        <datalist id = "players">
+            <option value = "Đỗ Duy Mạnh"></option>
+            <option value = "Nguyễn Tiến Linh"></option>
+            <option value = "Trần Đình Trọng"></option>
+            <option value = "Nguyễn Quang Hải"></option>
+            <option value = "Phan Văn Đức"></option>
+        </datalist>
+        <br/>
+        <p>
+            <b>Bạn có cam kết không quay lưng khi đội bóng đá chưa được tốt</b>
+        </p>
+        <label for = "agree">Tôi cam kết</label>
+        <br/>
+        <input
+        type = "checkbox"
+        id = "agree"
+        name = "agree"
+        />
+        <br/>
+        <button type = "submit">Gửi đơn</button>
+        <button type = "reset">Xóa đi, viết lại hết</button>
+    </form>
+    
+</body>
+</html>

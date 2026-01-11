@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.container {
+    width: 100vw;
+    height: 800px;
+    border: 5px solid gray;
+    display: flex;
+    flex-direction: row;
+    /* flex-wrap: nowrap; các flex items sẽ không chuyển xuống hàng dưới chỉ ở một hàng duy nhất */
+    flex-wrap: wrap; /* các flex items sẽ tự động xuống hàng*/
+    flex-grow: row wrap; /* thay thế 2 dòng css ở trên*/
+    justify-content: flex-start; /* căn chỉnh theo trục main(trục ngang)*/
+    align-items: flex-start; /* căn chỉnh theo trục cross (trục dọc)*/
+}
+.box {
+    height: 200px;
+    padding: 10px;
+    /** flex-grow
+        flex-shrink
+        flex-basic**/
+    flex-basis: 200px; /** xác định kích thước của một flex items trước khi giá trị của các thuộc tính grow và shrink được áp dụng**/
+    flex-grow: 1; /** tăng kích thước của flex iteams theo trục main bắt đầu từ flex-basis
+                Nó sẽ chiếm hết khoảng không gian còn lại của contianer**/
+    flex-shrink: 1; /** chỉ có tác dụng khi khoảng khôg gian khả dụng có giá tị ấm, tức là các flex items bị tra ra ngoài**/
+    flex: 1 1 auto; /**áp dụng cho 3 flex ở trên flex: grow shrink basis**/
+}
+.box p {
+    font-size: 20px;
+    color: white;
+}
+.box-1 {
+    background-color: orange;
+    order: 2; /** thay đổi vị trí xuất hiện của các flex items**/
+}
+.box-2 {
+    background-color: green;
+    flex-grow: 3;
+    order: 1;
+}
+.box-3 {
+    background-color: rgb(74, 74, 220);
+}

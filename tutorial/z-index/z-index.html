@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "z-index.css">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 200px;
+            height: 200px;
+            position: relative;
+        }
+
+        .top {
+            background-color: lightcoral;
+            z-index: 2;
+        }
+
+        .bot {
+            background-color: lightblue;
+            z-index: 1;
+            margin-top: -150px; /* To create overlap */
+        }
+        @media (max-width: 600px) {
+            body {
+                background-color: red;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class = "box top"></div>
+
+    <p>Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit. Perferendis deleniti
+        quasi eos qui quod, excepturi distinctio 
+        corporis repellendus inventore voluptatibus 
+        quisquam sequi, quo libero! Voluptas vel repellat quasi sequi 
+        veritatis.
+    </p>
+    <div class = "box bot"></div>
+</body>
+</html>

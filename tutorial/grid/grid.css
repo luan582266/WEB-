@@ -1,0 +1,48 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+body {
+    padding: 20px;
+}
+.item {
+    background-color: gold;
+    border: 1px solid grey;
+    min-height: 50px;
+}
+.container {
+    display: grid;
+    height: 100vh;
+    /* grid-template-columns: 300px 100px 200px; */
+    grid-template-rows: 100px 1fr 1fr 100px;
+    /* grid-template-columns: 400px 2fr 1fr; * fraction: 1 phần của không gian có sẵn, hiểu đơn giản là nó sẽ chia theo tỉ lệ ứng với các phần tử trong cùng một hàng * */
+    grid-template-columns: repeat(3, 1fr); /** lặp lại 4 lần, sẽ tạo ra 8 columns**/
+    /* grid-auto-rows: 200px; * chiều cao tự động cho các hàng * */
+    /* grid-auto-rows: minmax(60px, auto); * chiều cao nhỏ nhất cho các hàng là 60px, nếu các hàng khác cao hơn thì sẽ tự động điều chỉnh * */
+    grid-template-areas: 
+        "header header header"
+        "sidebar content content"
+        "sidebar comment comment" /** đặt tên cho các vùng trong grid, các vùng có thể lặp lại **/
+        "footer footer footer";   
+
+    column-gap: 10px;
+    row-gap: 10px; 
+}
+.item-5 {
+    /* grid-column-start: 2; 
+    grid-column-end: 4;   */   /* item số 5 sẽ chiếm từ vị trí 2 đến vị trí 4 theo hàng dọc; tương tự row cũng như vậy */
+    /* grid-row: 2 / 4; item số 5 sẽ chiếm từ vị trí 2 đến vị trí 4 theo hàng ngang, thay thế cho 2 dòng ở trên, tương tự column cũng như vậy */
+    grid-area: footer;
+}
+.item-1 {
+    grid-area: header;
+}
+.item-2 {
+    grid-area: sidebar;
+}
+.item-3 {
+    grid-area: content;
+}
+.item-4 {
+    grid-area: comment;
+}
