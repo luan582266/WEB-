@@ -1,0 +1,130 @@
+* {
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+body {
+    font-family: 'League Spartan', sans-serif; 
+    min-height: 100vh; /* Đảm bảo chiều cao tối thiểu của body là 100% chiều cao viewport */
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    background-color: #F9F4FA;
+    padding: 40px 20px;
+}
+.container{
+    max-width: 1100px; /* Giới hạn chiều rộng tối đa của container */
+    width: 100%;
+}
+.top-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+.text-content {
+    max-width: 450px;
+}
+.text-content h1 {
+    color: #2F053B;
+    font-size: 3.5rem;
+    line-height: 0.85; /* Giảm khoảng cách dòng để chữ gần nhau hơn */
+    margin-bottom: 25px; 
+    max-width: 13ch; /* Ép chữ xuống dòng như mẫu */
+}
+.text-content p {
+    color: #937b92;
+    line-height: 1.6; 
+    font-weight: 500; /* Tăng độ đậm của chữ */
+}
+.review  {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 70px;
+}
+.review-content {
+    background-color: #E6DBE9;
+    padding: 15px 30px;
+    border-radius: 8px; 
+    display: flex; 
+    align-items: center; 
+    gap: 25px; 
+}
+.review-content span {
+    color: #937b92;
+    font-weight: 700;
+}
+.card-1 {
+   margin-left: 0;
+}
+.card-2 {
+    margin-left: 40px;
+}
+.card-3 {
+    margin-left: 80px;
+}
+.information {
+    display: flex; 
+    gap: 50px;
+    height: 300px;
+}
+.infor-card {
+    background-color: #4f135f;
+    color: white;
+    padding: 40px; 
+    border-radius: 10px;
+    height: fit-content; /* Chiều cao vừa với nội dung bên trong */
+}
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 20px; 
+    margin-bottom: 25px;
+}
+.user-info img {
+    width: 40px;
+    border-radius: 50%;
+}
+.user-info h3 {
+    font-size: 1rem;
+}
+h4 {
+    color: #AE21A9;
+    margin-top: 4px;
+}
+.comment {
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+.card-1 {
+    margin-top: 0;
+}
+.card-2 {
+    margin-top: 20px;
+}
+.card-3 {
+    margin-top: 40px;
+}
+/* Responsive cho Mobile */
+@media (max-width: 900px) {
+    .top-section, .information {
+        flex-direction: column;
+        align-items: center;
+        text-align: center; /* Căn giữa chữ khi trên mobile */
+        height: auto; /* Tự động điều chỉnh chiều cao */
+    }
+    .review h1 {
+        max-width: 100%;
+    } /* Cho phép tiêu đề chiếm toàn bộ chiều rộng trên mobile */
+    .review-content {
+            width: 100%; /* Cho phép các thẻ review-content chiếm toàn bộ chiều rộng trên mobile */
+            flex-direction: column; /* Chuyển hướng nội dung thành cột */
+            gap: 10px;
+    }
+    .card-1, .card-2, .card-3 {
+        align-items: center;
+    }
+    
+}

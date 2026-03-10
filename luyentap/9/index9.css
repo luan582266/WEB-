@@ -1,0 +1,31 @@
+* {
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+body {
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    height: 100vh; 
+}
+.stars {
+    display: inline-block; 
+    direction: rtl; /* Đặt hướng từ phải sang trái để dễ dàng chọn sao từ phải qua trái */
+    unicode-bidi: bidi-override; /* Đảm bảo rằng các ký tự được hiển thị đúng hướng */
+    font-size: 30px; 
+    user-select: none; /* Ngăn chặn việc chọn văn bản khi nhấp chuột */
+}
+.stars input {
+    display: none; 
+}
+.stars label {
+    color: #ccc; 
+    cursor: pointer; 
+    transition: .3s ease;
+}
+.stars input:checked~label, 
+.srars label:hover, 
+.stars label:hover~label{
+    color: purple;
+}

@@ -1,0 +1,54 @@
+* {
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+body {
+    font-family: 'Popins', sans-serif; 
+    background-color: #000000; 
+    color: #ffffff; 
+    height: 100vh; 
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+}
+.cards {
+    display: flex; 
+    flex-direction: column;
+    gap: 15px;
+}
+.card-red {
+    background-color: rgb(241, 73, 73);
+}
+.card-blue {
+    background-color: #3b82f6;
+}
+.card-green {
+    background-color: #22c55e;
+}
+.cards .card {
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    width: 250px;
+    height: 100px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 400ms;
+}
+.card p{
+    font-size: 1em;
+    font-weight: 700;
+}
+.card:hover {
+    transform: scale(1.1,1.1); /* phóng to phần tử lên 110% theo cả chiều ngang và dọc. */
+}
+.cards:hover> .card:not(:hover){ /* > .card:not(:hover) chọn tất cả các phần tử .card bên trong .cards nhưng không phải phần tử đang được hover. */
+    transform: scale(0.9, 0.9); 
+    filter: blur(10px); 
+    /*  Nếu giá trị > 1 → phần tử được phóng to. 
+        Nếu giá trị < 1 → phần tử được thu nhỏ.
+        Nếu giá trị = 1 → giữ nguyên kích thước.   */                   
+}

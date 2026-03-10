@@ -1,0 +1,53 @@
+* {
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box; 
+}
+body {
+    background-color: black; 
+}
+section {
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    height: 100vh; 
+    width: 100%;
+    flex-direction: column;
+}
+.form-groups {
+    position: relative; 
+    margin: 12px 0; 
+}
+.form-groups input {
+    padding: 8px 10px; 
+    font-size: 18px; 
+    border-radius: 5px;
+    border: #acacac solid 1px;
+    background-color: transparent; /* Thêm nền trong suốt */
+    color: #eee; 
+    transition: 0.15s all ease;
+}
+.form-groups input:focus { /* Khi input được focus, thay đổi màu border và background */
+    border-color: #eee; 
+}
+.form-groups input::placeholder { /* Ẩn placeholder khi không cần thiết */
+    color: transparent; 
+}
+.form-groups .form-label {
+    position: absolute; 
+    top: 9px; 
+    left: 0;  
+    font-size: 18px; 
+    padding: 0 10px; 
+    color: #acacac; 
+    pointer-events: none; /* Cho phép click vào input mà không bị ảnh hưởng bởi label */
+    transition: 0.15s all ease;
+}
+.form-groups input:focus + .form-label, /* khi ô input được click thì phần tử label ngay sau nó sẽ được áp dụng style */
+.form-groups input:not(:placeholder-shown) + /* giúp nhãn nổi lên ngya cả khi người dùng rời khỏi ô nhưng đã nhập dữ liệu */
+.form-label {
+    transform: translate(5px, -22px);
+    background-color: black; 
+    font-size: 14px; 
+    color: #eee; 
+}
