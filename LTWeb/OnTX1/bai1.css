@@ -1,0 +1,101 @@
+.header {
+    background-color: rgb(166, 255, 0);
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+.logo {
+    height: 100px;
+    margin-right: 10px;
+    object-fit: contain;
+}
+.text-container {
+    display: flex;
+    flex-direction: column;
+}
+.text-container .sub-title {
+    margin-left: 500px;
+}
+.text-container .sub-title1 {
+    margin-left: 400px;
+}
+.menu {
+    list-style-type: none;
+    padding: 0; 
+    margin:0; 
+    width: 200px; 
+    background-color: skyblue;
+    display: flex;
+    flex-direction: column;
+}
+.menu li {
+    position: relative; /* Gốc tọa độ để menu con bám vào */
+    border-bottom: 1px solid black;
+}
+.menu li a {
+    display: block; /* Cho phép toàn bộ diện tích của phần tử a có thể click được */
+    text-decoration: none;
+    padding: 10px;
+}
+.menu li:hover {
+    background-color: #5aa7ea;
+}
+.sub-menu {
+    display: none; /* Ẩn menu con mặc định */ 
+    position: absolute; /* Đặt menu con ở vị trí tuyệt đối so với phần tử cha */
+    left: 200px; 
+    top: 0; /* Đặt menu con ngay bên phải phần tử cha */
+    width: 200px; 
+    list-style-type: none;
+    padding: 0; /* Loại bỏ padding mặc định của ul */
+    background-color:rgb(200, 195, 195);
+    z-index: 10; /* Đảm bảo menu con hiển thị trên các phần tử khác */
+}
+.sub-menu li {
+    border-bottom: 1px solid black;
+}
+.menu li:hover > .sub-menu {
+    display: block; /* Hiển thị menu con khi hover vào phần tử cha */
+}
+.main-content {
+    background-color: rgb(15, 215, 25);
+}
+.footer {
+    display: flex;
+}
+.b h4 {
+    margin-left: 100px;
+    font-size: 30px;
+}
+body {
+    background-color: rgb(15, 215, 25);
+}
+.b ul {
+    list-style-type: none;
+}
+.b ul a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding: 20px;
+}
+.c img {
+    width: 250px;
+    height: auto;
+}
+.c {
+    display: flex;       /* Kích hoạt chế độ nằm ngang */
+    align-items: flex-start; /* Căn cho chữ và ảnh bắt đầu từ đỉnh trên cùng */
+    gap: 20px;          /* Tạo khoảng cách giữa ảnh và chữ */
+    padding: 20px;      /* Khoảng cách đệm bên trong */
+}
+.c p {
+    flex: 1;            /* Giúp đoạn văn tự động chiếm hết phần không gian còn lại */
+    text-align: justify; /* Căn đều hai bên cho đẹp như trong sách */
+    margin: 0;          /* Xóa bỏ khoảng cách mặc định của thẻ p */
+}
+* {
+    padding: 0; 
+    margin: 0; 
+    box-sizing: border-box; 
+}
